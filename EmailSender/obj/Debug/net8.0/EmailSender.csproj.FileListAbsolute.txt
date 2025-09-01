@@ -1,0 +1,14 @@
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\bin\Debug\net8.0\EmailSender.exe
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\bin\Debug\net8.0\EmailSender.deps.json
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\bin\Debug\net8.0\EmailSender.runtimeconfig.json
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\bin\Debug\net8.0\EmailSender.dll
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\bin\Debug\net8.0\EmailSender.pdb
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\obj\Debug\net8.0\EmailSender.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\obj\Debug\net8.0\EmailSender.AssemblyInfoInputs.cache
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\obj\Debug\net8.0\EmailSender.AssemblyInfo.cs
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\obj\Debug\net8.0\EmailSender.csproj.CoreCompileInputs.cache
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\obj\Debug\net8.0\EmailSender.dll
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\obj\Debug\net8.0\refint\EmailSender.dll
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\obj\Debug\net8.0\EmailSender.pdb
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\obj\Debug\net8.0\EmailSender.genruntimeconfig.cache
+C:\Users\Ashish\OneDrive\Desktop\EmailPrototype\EmailSender\obj\Debug\net8.0\ref\EmailSender.dll
